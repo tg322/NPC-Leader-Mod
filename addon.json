@@ -1,0 +1,12 @@
+{
+  "title": "Centralized NPC Squad AI",
+  "type": "servercontent",
+  "tags": [
+    "fun",
+    "realism"
+  ],
+  "ignore": [
+    ".git/*",
+    ".DS_Store"
+  ]
+}
